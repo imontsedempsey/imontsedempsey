@@ -12,5 +12,5 @@ Python · TypeScript · Next.js · Streamlit · SQLite · Docker · Jupyter · C
 
 ## Contacto
 
-* LinkedIn: www.linkedin.com/in/montserrat-muñoz-6bb058444
+* LinkedIn: [Montserrat Muñoz](https://www.linkedin.com/in/montserrat-muñoz-6bb058444)
 * Correo: montse.munoz.aguirre@gmail.com
