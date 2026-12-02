@@ -1,16 +1,16 @@
-## Hi there 👋
+# Hola, soy Montserrat Muñoz 👋
 
-<!--
-**imontsedempsey/imontsedempsey** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Estudiante de Ingenieria Civil en Informatica y Telecomunicaciones en la Universidad Finis Terrae (Santiago, Chile).
+Me interesan el software, los datos y las redes, y estoy aprendiendo
+[ciberseguridad / lo que quieras destacar].
 
-Here are some ideas to get you started:
+🌐 **Portafolio:** [montserrat-munoz.vercel.app](https://montserrat-munoz.vercel.app)
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Tecnologías
+
+Python · TypeScript · Next.js · Streamlit · SQLite · Docker · Jupyter · Cisco Packet Tracer
+
+## Contacto
+
+* LinkedIn: www.linkedin.com/in/montserrat-muñoz-6bb058444
+* Correo: montse.munoz.aguirre@gmail.com
