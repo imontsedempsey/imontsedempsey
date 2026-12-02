@@ -1,9 +1,7 @@
 # Hola, soy Montserrat Muñoz 👋
 
-Estudiante de Ingenieria Civil en Informatica y Telecomunicaciones en la Universidad Finis Terrae (Santiago, Chile).
-Me interesan el software, los datos y las redes, y estoy aprendiendo
-[ciberseguridad / lo que quieras destacar].
-
+Estudiante de Ingeniería Civil en Informática y Telecomunicaciones en la Universidad Finis Terrae (Santiago, Chile).
+Me interesan el software, los datos y las redes, y me motiva aprender ciberseguridad, en especial seguridad en redes, protección de sistemas y buenas prácticas de desarrollo seguro.
 🌐 **Portafolio:** [montserrat-munoz.vercel.app](https://montserrat-munoz.vercel.app)
 
 ## Tecnologías
